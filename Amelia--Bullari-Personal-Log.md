@@ -1,7 +1,9 @@
-We have discussed about the team leader and decided to be Klaus Cepani
+# Week 1
 
-We have created a Whatsapp group , where we will discus everything about the project
+1. We have discussed about the team leader and decided to be Klaus Cepani
 
-Decided about the idea of our project 
+1.  We have created a Whatsapp group , where we will discus everything about the project
 
-Held our first meeting 
+1.  Decided about the idea of our project 
+
+1.  Held our first meeting 
