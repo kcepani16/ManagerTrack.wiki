@@ -1,3 +1,4 @@
+[Week 1](https://github.com/kcepani16/ManagerTrack/wiki/Home/week1)
 1.  Chose **Klaus Cepani** as group leader.
 
 2.  Created Whatsapp group to make communication easy.
