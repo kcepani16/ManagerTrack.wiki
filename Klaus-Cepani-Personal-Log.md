@@ -1,3 +1,4 @@
+# Week 1
 1)Decided the team leader is going to be Klaus Cepani
 
 2)Discussed about the project idea. We had as a first idea to make a rental od heavy Types of machinery but after talking with each other and also with the professor we had a final conclusion to make a program for Sallilari to simplify all his
