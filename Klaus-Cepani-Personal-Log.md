@@ -1,3 +1,14 @@
+# Week 2
+
+1. Every team member made detailed research on the chosen topic this week.
+
+1. Decided that is going to be a web application.
+
+1. Discussed with each other the main functions in our.
+
+1. Started to make the schemas ready.
+
+1. The meeting was directed by me.
 
 # Week 1
 
