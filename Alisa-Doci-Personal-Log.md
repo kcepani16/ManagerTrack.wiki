@@ -5,4 +5,12 @@
 * Started working on the Requirements Specification document due next week.
 * Started researching similar software projects in order to get a better understanding of what we will be working on this semester.
 
+***
 
+
+
+# **Week 2*
+* Since we all decided to make this software a Web application, I stared researching the ideal framework to work on this project. 
+* Our main options are Django and Symfony.
+* Finished my part on Requirement Specification Document. ( Part 3. Requirements)
+* Started working on the first draft of sketches for the main pages of the Web Application.
