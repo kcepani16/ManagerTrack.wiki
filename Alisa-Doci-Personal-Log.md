@@ -9,7 +9,7 @@
 
 
 
-# **Week 2*
+ **Week 2*
 * Since we all decided to make this software a Web application, I stared researching the ideal framework to work on this project. 
 * Our main options are Django and Symfony.
 * Finished my part on Requirement Specification Document. ( Part 3. Requirements)
