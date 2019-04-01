@@ -14,3 +14,10 @@
 * Our main options are Django and Symfony.
 * Finished my part on Requirement Specification Document. ( Part 3. Requirements)
 * Started working on the first draft of sketches for the main pages of the Web Application.
+
+***
+
+# **Week 3**
+* Chose Symfony as our main framework, downloaded it and started getting familiarized with it. 
+* Completely finished the first draft of sketches.
+* Finished the Requirements Specification Document, all together.
