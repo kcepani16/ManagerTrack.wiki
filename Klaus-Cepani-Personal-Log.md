@@ -1,4 +1,13 @@
 # Week 3
+1. Downloaded Symphony it and started getting familiarized with it.
+
+1. Completely finished the sketches.
+
+1. Finished the Requirements Specification Document together.
+
+1. Talked with each other about our abilities and what we can do.
+
+1. Talked with each other how to make working with each other easy.
 
 # Week 2
 
