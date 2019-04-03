@@ -1,4 +1,4 @@
-  ** Week 2**
+  **Week 2**
 * We did the meeting at Epoka Campus.
 
 * We decided together that the application will be a Web Application .
