@@ -11,14 +11,31 @@
 
 # Week 2
 
-We did the meeting at Epoka.
+. We did the meeting at Epoka.
 
-We decided together that the application will be a Web Application .
+. We decided together that the application will be a Web Application .
 
-We discussed the main functions in our Web Application.
+. We discussed the main functions in our Web Application.
 
-We made detailed research on the topic that were chosen this week.
+. We made detailed research on the topic that were chosen this week.
 
-We started working and making the schemas ready.
+. We started working and making the schemas ready.
 
-The meeting that we did was at Epoka and was directed by Klaus Cepani.
+. The meeting that we did was at Epoka and was directed by Klaus Cepani.
+
+
+# Week 3
+
+. We had the meeting at Le Bon .
+
+. We downloaded Symphony and trying to work and understand more that.
+
+. We worked on sketches and we had finished most of them.
+
+. We shared with each other our abilities in order to decide what to do.
+
+We did the Requirements Specification Document together.
+
+Decided some topics to discuss in other meeting,which will be decided in days that are comming.
+
+. Meeting was directed by Klaus.
