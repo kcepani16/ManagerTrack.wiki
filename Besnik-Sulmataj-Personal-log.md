@@ -20,7 +20,7 @@
 
 
 
-# # Week 1
+# Week 1
 
 1. We have discussed about the team leader and choose Klaus Cepani.
 
