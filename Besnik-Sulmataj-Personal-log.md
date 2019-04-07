@@ -1,4 +1,10 @@
-  **Week 2**
+ # **Week 3**
+* We chose Symfony as our main framework and we downloaded it and started getting familiarized with it.
+* Completely finished the first draft of sketches.
+* Finished the Requirements Specification Document, all together. 
+* Discussed about next meetings.
+
+# **Week 2**
 * We did the meeting at Epoka Campus.
 
 * We decided together that the application will be a Web Application .
@@ -14,7 +20,7 @@
 
 
 
-# Week 1
+# # Week 1
 
 1. We have discussed about the team leader and choose Klaus Cepani.
 
