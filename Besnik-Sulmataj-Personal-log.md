@@ -1,7 +1,7 @@
  # **Week 3**
 * We chose Symfony as our main framework and we downloaded it and started getting familiarized with it.
 * Completely finished the first draft of sketches.
-* Finished the Requirements Specification Document, all together. 
+* Finished the Requirements Specification Document, my job was from the executive summary until the non-functional requirements!
 * Discussed about next meetings.
 
 # **Week 2**
