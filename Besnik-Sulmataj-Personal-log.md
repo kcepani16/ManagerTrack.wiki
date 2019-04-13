@@ -1,4 +1,9 @@
- # **Week 3**
+# Week 4
+ * The group meeting was to discuss about use case scenarios.
+*  I  tried to implement the logic of use case scenarios in our web application.
+*  Due to midterm, the rest of the week I was occuppied studying.
+*  Looking forward to next group meeting. 
+# **Week 3**
 * We chose Symfony as our main framework and we downloaded it and started getting familiarized with it.
 * Completely finished the first draft of sketches.
 * Finished the Requirements Specification Document, my job was from the executive summary until the non-functional requirements!
