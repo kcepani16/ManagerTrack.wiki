@@ -7,8 +7,6 @@
 
 ***
 
-
-
 # **Week 2**
 * Since we all decided to make this software a Web application, I stared researching the ideal framework to work on this project. 
 * Our main options are Django and Symfony.
@@ -21,6 +19,8 @@
 * Chose Symfony as our main framework, downloaded it and started getting familiarized with it. 
 * Completely finished the first draft of sketches.
 * Finished the Requirements Specification Document, all together.
+
+***
 
 # **Week 4**
 * Solved the Use Cases from the lab session.
