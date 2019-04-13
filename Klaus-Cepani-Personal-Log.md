@@ -1,3 +1,12 @@
+# Week 4
+1. We talked about the User Case Scenarios
+
+1. Alisa showed us the ones she did and explained to us.
+
+1. We tried to implement the logic in our web application.
+
+1. After the User Case Scenarios, we mostly studied.
+
 # Week 3
 1. Downloaded Symphony it and started getting familiarized with it.
 
