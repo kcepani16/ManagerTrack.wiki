@@ -21,3 +21,8 @@
 * Chose Symfony as our main framework, downloaded it and started getting familiarized with it. 
 * Completely finished the first draft of sketches.
 * Finished the Requirements Specification Document, all together.
+
+# **Week 4**
+* Solved the Use Cases from the lab session.
+* Started to create an idea of how we can create the Use Cases of our application.
+* Studied for the exam.
