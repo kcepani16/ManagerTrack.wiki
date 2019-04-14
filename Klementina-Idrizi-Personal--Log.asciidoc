@@ -10,23 +10,23 @@
 
 # Week 3
 
-. We had the meeting at Le Bon .
+. I participated at the meeting that we had at  Le Bon .
 
-. We downloaded Symphony and trying to work and understand more that.
+. I downloaded Symphony and trying to work and understand more that.
 
-. We worked on sketches and we had finished most of them.
+. I worked on sketches and as a team we have finished most of them.
 
 . We shared with each other our abilities in order to decide what to do.
 
 . We did the Requirements Specification Document together.
 
-. Decided some topics to discuss in other meeting,which will be decided in days that are comming.
+. Decided some topics to discuss in other meeting,which will be decided in days that are coming.
 
 . Meeting was directed by Klaus.
 
 # Week 2
 
-. We did the meeting at Epoka.
+. I participated in the meeting at Epoka.
 
 . We decided together that the application will be a Web Application .
 
@@ -34,7 +34,7 @@
 
 . We made detailed research on the topic that were chosen this week.
 
-. We started working and making the schemas ready.
+. I started working and making the schemas ready.
 
 . The meeting that we did was at Epoka and was directed by Klaus Cepani.
 
