@@ -25,11 +25,3 @@ Finished the Requirements Specification Document together.
 
 Talked with each other about our abilities and what each of us can do .
 
-# Week 4
-
-In our meeting talked about the User Case Scenarios.
-
-I tried to understand them also by Alisa's work.
-
-I tried to implement that logic in our web application.
-
