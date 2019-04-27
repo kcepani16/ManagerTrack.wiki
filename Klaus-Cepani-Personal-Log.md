@@ -1,3 +1,13 @@
+# Week 5
+1. We talked about the diagrams.
+1. Talked with a manager of the Salillari  group
+1. Talked about our abilities and how to be a more efficient team.
+1. I, Klaus with the help of Alisa assigned the schemas to the team members as follows:
+*  DFD,ERD&State Diagram to Klementina Idrizi and Amelia Bullari
+*  Sequence and Colaboration Diagram to Besnik Sulmataj
+*  Swimlane and Object Diagram to Alisa Doci
+*  Class and Activity Diagram to Klaus Cepani.
+
 # Week 4
 1. We talked about the User Case Scenarios
 
@@ -16,11 +26,11 @@
 
 1. Talked with each other about our abilities and what we can do.
 
-1. Talked with each other how to make working with each other easy.
+1. Talked with each other how to make working with each other easily.
 
 # Week 2
 
-1. Every team member made detailed research on the chosen topic this week.
+1. Every team member made a detailed research on the chosen topic this week.
 
 1. Decided that is going to be a web application.
 
