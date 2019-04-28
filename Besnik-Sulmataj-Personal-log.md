@@ -1,3 +1,8 @@
+# week 5
+* Group meeting to disccuss about the diagrams.
+* I Talked with a manager of the Salillari group
+* I discussed with the group about our abilities and how to be a more efficient team.
+* I chose to work with the diagrams particularly with  Sequence and Colaboration Diagram
 # Week 4
  * The group meeting was to discuss about use case scenarios.
 *  I  tried to implement the logic of use case scenarios in our web application.
