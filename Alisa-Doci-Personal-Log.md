@@ -1,4 +1,4 @@
-# **Week 5**
+# **Week 6**
 * In our previous group meeting, we discussed and assigned all the design diagrams we have to work on in our next assignment.
 * We had a small discussion with the manager of the Salillari group, who gave us some much needed information, which is going to be very useful in the current and up-coming phases of the project.
 * In the following two weeks I am going to work on Swimlane and Object Diagrams.
