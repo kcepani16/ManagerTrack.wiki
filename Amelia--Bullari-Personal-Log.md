@@ -26,7 +26,7 @@ Finished the Requirements Specification Document together.
 Talked with each other about our abilities and what each of us can do .
 
 
-#Week 4
+# Week 4
 This time , in our meeting we discussed about User Scenarios.
 
 Alisa had prepared some scenarios and from that started to make other.
@@ -37,7 +37,7 @@ Then we mostly studied because is the midterm week.
 
 
 
-#Week 5
+# Week 5
 In our meeting talked about diagrams
 
 I Have talked with a manger of Salillari group which gave some important information.
