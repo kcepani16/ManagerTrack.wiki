@@ -9,39 +9,39 @@
 1.  Held our first meeting 
 
 # Week 2
-1.This week I made some research about my part. 
+1. This week I made some research about my part. 
 
-2.After looking at some examples I was more clear about what I was going to write.
+2. After looking at some examples I was more clear about what I was going to write.
  
-3.In the first week I  did almost  all the work but there are also some little things to be done
+3. In the first week I  did almost  all the work but there are also some little things to be done
 
 
 # Week 3 
-1.We downloaded Symphony and trying to work and understand more.
+1. We downloaded Symphony and trying to work and understand more.
 
-2.Completely finished the sketches.
+2. Completely finished the sketches.
 
-3.Finished the Requirements Specification Document together.
+3. Finished the Requirements Specification Document together.
 
-4.Talked with each other about our abilities and what each of us can do .
+4. Talked with each other about our abilities and what each of us can do .
 
 
 # Week 4
-1.This time , in our meeting we discussed about User Scenarios.
+1. This time , in our meeting we discussed about User Scenarios.
 
-2.Alisa had prepared some scenarios and from that started to make other.
+2. Alisa had prepared some scenarios and from that started to make other.
 
-3.I tried to implement the logic in our web application.
+3. I tried to implement the logic in our web application.
 
-4.Then we mostly studied because is the midterm week.
+4. Then we mostly studied because is the midterm week.
 
 
 
 # Week 5
-1.In our meeting talked about diagrams
+1. In our meeting talked about diagrams
 
-2.I Have talked with a manger of Salillari group which gave some important information.
+2. I Have talked with a manger of Salillari group which gave some important information.
 
-3.I had a conversation with our group how to be a more efficient team
+3. I had a conversation with our group how to be a more efficient team
 
-4.Klementina and I have choose to work with DFD, ERD and State Diagrams.
+4. Klementina and I have choose to work with DFD, ERD and State Diagrams.
