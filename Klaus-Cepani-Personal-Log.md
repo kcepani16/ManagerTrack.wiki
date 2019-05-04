@@ -1,4 +1,4 @@
-# Week 5
+# Week 6
 1. We talked about the diagrams.
 1. Talked with a manager of the Salillari  group
 1. Talked about our abilities and how to be a more efficient team.
@@ -7,6 +7,9 @@
 *  Sequence and Colaboration Diagram to Besnik Sulmataj
 *  Swimlane and Object Diagram to Alisa Doci
 *  Class and Activity Diagram to Klaus Cepani.
+# Week 5
+
+Midterm exam
 
 # Week 4
 1. We talked about the User Case Scenarios
