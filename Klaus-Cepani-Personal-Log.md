@@ -3,8 +3,8 @@
 1. Talked with a manager of the Salillari  group
 1. Talked about our abilities and how to be a more efficient team.
 1. I, Klaus with the help of Alisa assigned the schemas to the team members as follows:
-*  DFD,ERD&State Diagram to Klementina Idrizi and Amelia Bullari
-*  Sequence and Colaboration Diagram to Besnik Sulmataj
+*  DFD, ERD&State Diagram to Klementina Idrizi and Amelia Bullari
+*  Sequence and Collaboration Diagram to Besnik Sulmataj
 *  Swimlane and Object Diagram to Alisa Doci
 *  Class and Activity Diagram to Klaus Cepani.
 # Week 5
