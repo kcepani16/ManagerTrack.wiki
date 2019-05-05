@@ -1,3 +1,11 @@
+# Week 7
+1. I worked with the group because we had a lack of communication.
+1. I reorganized the meeting report file because of the midterm week.
+1. I worked on the diagram that I had assigned Alisa helped all of us.
+* Class Diagram 
+* Activity Diagram
+
+
 # Week 6
 1. We talked about the diagrams.
 1. Talked with a manager of the Salillari  group
