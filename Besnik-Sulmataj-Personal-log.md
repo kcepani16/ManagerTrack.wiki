@@ -1,8 +1,16 @@
-# week 5
+# Week 7
+* The past week I have been working only with the diagrams that the team Leader Klaus gave me.
+
+* I fully finished:
+1. Sequence Diagram.
+2. Collaboration diagram
+# Week 6
 * Group meeting to disccuss about the diagrams.
 * I Talked with a manager of the Salillari group
 * I discussed with the group about our abilities and how to be a more efficient team.
-* I chose to work with the diagrams particularly with  Sequence and Colaboration Diagram
+* I chose to work with the diagrams particularly with  Sequence and Colaboration Diagram in the following weeks.
+# Week 5
+* MIDTERM WEEK
 # Week 4
  * The group meeting was to discuss about use case scenarios.
 *  I  tried to implement the logic of use case scenarios in our web application.
