@@ -35,9 +35,13 @@
 
 4. Then we mostly studied because is the midterm week.
 
-
-
 # Week 5
+
+1. Midterm week 
+
+
+
+# Week 6
 1. In our meeting talked about diagrams
 
 2. I Have talked with a manger of Salillari group which gave some important information.
