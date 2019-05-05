@@ -42,10 +42,17 @@
 
 
 # Week 6
-1. In our meeting talked about diagrams
+1. In our meeting talked about diagrams.
 
 2. I Have talked with a manger of Salillari group which gave some important information.
 
-3. I had a conversation with our group how to be a more efficient team
+3. I had a conversation with our group how to be a more efficient team.
 
 4. Klementina and I have choose to work with DFD, ERD and State Diagrams.
+
+
+# Week 7
+1. During this week I was working on the diagrams that I had but also we were consulting with Alisa which helped us in everything we asked for.
+
+*DFD, ERD, State Diagrams
+
