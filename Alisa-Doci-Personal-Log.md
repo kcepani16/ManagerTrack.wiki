@@ -1,13 +1,13 @@
 # **Week 7**
 * During this week I worked really hard on designing, improving and modifying different types of diagrams, in order to have a consistent idea across all models. 
-* I finished: 
-  *Activity and Swimlane Diagrams;
-  *Class Diagram;
-  *Object Diagram;
-  *Component Diagram;
-  *ERD Diagram;
-  *DFD Diagrams; and
-  *Sequence Diagrams.
+* I completed: 
+ 1. Activity and Swimlane Diagrams;
+1.  Class Diagram;
+1.  Object Diagram;
+1.  Component Diagram;
+1.  ERD Diagram;
+1.  DFD Diagrams; and
+1.  Sequence Diagrams.
 * On this few days left until the deadline, together with the group, I will work on finishing all the other diagrams and also on completing the second draft of Requirements Document.
  
 ***
