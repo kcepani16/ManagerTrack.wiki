@@ -1,3 +1,17 @@
+# **Week 7**
+* During this week I worked really hard on designing, improving and modifying different types of diagrams, in order to have a consistent idea across all models. 
+* I finished: 
+  *Activity and Swimlane Diagrams;
+  *Class Diagram;
+  *Object Diagram;
+  *Component Diagram;
+  *ERD Diagram;
+  *DFD Diagrams; and
+  *Sequence Diagrams.
+* On this few days left until the deadline, together with the group, I will work on finishing all the other diagrams and also on completing the second draft of Requirements Document.
+ 
+***
+
 # **Week 6**
 * In our previous group meeting, we discussed and assigned all the design diagrams we have to work on in our next assignment.
 * We had a small discussion with the manager of the Salillari group, who gave us some much needed information, which is going to be very useful in the current and up-coming phases of the project.
