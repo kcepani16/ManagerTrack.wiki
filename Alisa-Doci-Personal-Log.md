@@ -1,5 +1,5 @@
 
-# **Week *8*
+# **Week 8**
 * I completed the remaining Diagrams:
 1. Use Case Diagrams;
 1. State Chart Diagrams;
