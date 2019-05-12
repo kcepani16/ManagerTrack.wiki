@@ -1,7 +1,18 @@
+# **Week *8*
+* I completed the remaining Diagrams:
+1. Use Case Diagrams;
+1. State Chart Diagrams;
+1. Deployment Diagrams;
+1. Collaboration Diagram.
+* Finished the second draft of the Software Documentation paper.
+* Submitted everything in GitHub. 
+
+***
+
 # **Week 7**
 * During this week I worked really hard on designing, improving and modifying different types of diagrams, in order to have a consistent idea across all models. 
 * I completed: 
- 1. Activity and Swimlane Diagrams;
+1. Activity and Swimlane Diagrams;
 1.  Class Diagram;
 1.  Object Diagram;
 1.  Component Diagram;
