@@ -1,8 +1,8 @@
 # Week 8
-I did a small improvement in the process that Alisa asked me. 
-I talked with the group on balancing the work.
-I talked with one of the guys that made the web page for Salillari.
-Alisa did the Requirement Specification.
+1. I did a small improvement in the process that Alisa asked me. 
+1. I talked with the group on balancing the work.
+1. I talked with one of the guys that made the web page for Salillari.
+1. Alisa did the Requirement Specification.
 
 # Week 7
 1. I worked with the group because we had a lack of communication.
