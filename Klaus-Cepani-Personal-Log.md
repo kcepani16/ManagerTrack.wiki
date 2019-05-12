@@ -1,3 +1,9 @@
+# Week 8
+I did a small improvement in the process that Alisa asked me. 
+I talked with the group on balancing the work.
+I talked with one of the guys that made the web page for Salillari.
+Alisa did the Requirement Specification.
+
 # Week 7
 1. I worked with the group because we had a lack of communication.
 1. I reorganized the meeting report file because of the midterm week.
@@ -41,7 +47,7 @@ Midterm exam
 
 # Week 2
 
-1. Every team member made a detailed research on the chosen topic this week.
+1. Every team member made detailed research on the chosen topic this week.
 
 1. Decided that is going to be a web application.
 
