@@ -1,3 +1,7 @@
+# Week 8
+* I completely finished my diagrams.
+* I discussed with the group on balancing the work within the group. 
+* I meeted  one of the guys that made the web page for Salillari group.
 # Week 7
 * The past week I have been working only with the diagrams that the team Leader Klaus gave me.
 
@@ -49,6 +53,5 @@
 1. Held our first meeting.
 
 1. Devided the work equaly.
-
 
 
