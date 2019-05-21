@@ -1,3 +1,10 @@
+# **Week 9**
+* Build the database of our software with all the necessary tables.
+* Started working on the front-end aspect of the software and already finished the Dashboard pages for the three main users: Admin, Employee, Customer.
+* Made the necessary database connections for Login, Sing up and Vehicle Catalog page in order to make them functional.
+
+
+***
 
 # **Week 8**
 * I completed the remaining Diagrams:
