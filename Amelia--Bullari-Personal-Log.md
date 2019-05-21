@@ -56,3 +56,8 @@
 
 *DFD, ERD, State Diagrams
 
+# Week 8
+1. I finished my diagrams.
+
+2. I discussed with the group on balancing the work within the group. 
+
