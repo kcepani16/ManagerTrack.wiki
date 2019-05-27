@@ -1,3 +1,7 @@
+# Week 9
+* Worked on the database of the software
+* Started working with the code for the software. 
+* Discussed with the group about how we going to separate work. 
 # Week 8
 * I completely finished my diagrams.
 * I discussed with the group on balancing the work within the group. 
@@ -53,5 +57,4 @@
 1. Held our first meeting.
 
 1. Devided the work equaly.
-
 
