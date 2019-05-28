@@ -1,3 +1,8 @@
+# Week 9
+Worked on the database of the web application
+Started working with the final draft.
+Started working with the design for the software.
+Discussed with the group about how we going to separate work and to fulfill all the requirements. 
 # Week 8
 1. I did a small improvement in the process that Alisa asked me. 
 1. I talked with the group on balancing the work.
