@@ -1,24 +1,32 @@
+# **Week 10**
+* During the course of this week, **I finished** the software developing part of the project, both front-end and back-end. 
+* **I worked on and finished** the CRUD (create-read-update-delete) functions for Admin, Employee and Customer. I used simple PHP as my programming language and MySQL to support the database. Only a few finishing touches are left.
+* Now, **I am patiently waiting** for the rest of my team-members to adjust the _FINAL DOCUMENTATION DRAFT_ according to the professor's recommendations, so that I can attach the _IMPLEMENTATION_ and _PROJECT MANAGEMENT_ parts.
+
+
+***
+
 # **Week 9**
-* Build the database of our software with all the necessary tables.
-* Started working on the front-end aspect of the software and already finished the Dashboard pages for the three main users: Admin, Employee, Customer.
-* Made the necessary database connections for Login, Sing up and Vehicle Catalog page in order to make them functional.
+* **I build the database** of our software with all the necessary tables.
+* **I Started working** on the front-end aspect of the software and already finished the Dashboard pages for the three main users: Admin, Employee, Customer.
+* **I made** the necessary database connections for Login, Sing up and Vehicle Catalog page in order to make them functional.
 
 
 ***
 
 # **Week 8**
-* I completed the remaining Diagrams:
+* **I completed** the remaining Diagrams:
 1. Use Case Diagrams;
 1. State Chart Diagrams;
 1. Deployment Diagrams;
 1. Collaboration Diagram.
-* Finished the second draft of the Software Documentation paper.
-* Submitted everything in GitHub. 
+* **Finished** the second draft of the Software Documentation paper.
+* **And Submitted** everything in GitHub. 
 
 ***
 
 # **Week 7**
-* During this week I worked really hard on designing, improving and modifying different types of diagrams, in order to have a consistent idea across all models. 
+* During this week **I worked really hard on** designing, improving and modifying different types of diagrams, in order to have a consistent idea across all models. 
 * I completed: 
 1. Activity and Swimlane Diagrams;
 1.  Class Diagram;
