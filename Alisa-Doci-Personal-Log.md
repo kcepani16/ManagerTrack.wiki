@@ -8,7 +8,7 @@
 
 # **Week 9**
 * **I build the database** of our software with all the necessary tables.
-* **I Started working** on the front-end aspect of the software and already finished the Dashboard pages for the three main users: Admin, Employee, Customer.
+* **I started working** on the front-end aspect of the software and already finished the Dashboard pages for the three main users: Admin, Employee, Customer.
 * **I made** the necessary database connections for Login, Sing up and Vehicle Catalog page in order to make them functional.
 
 
