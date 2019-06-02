@@ -1,3 +1,10 @@
+# Week 10
+* I help in the building of the database and finished it.
+* I have redone the ERD diagram as the database became more efficient and need an update.
+* I have created a project and found the critical path.
+* Made the Gantt Chart. 
+* After finding the Critical Path I realized that the time spent could have been used in a much more efficient way.
+* Helped Alisa with some PHP code.
 # Week 9
 1.  Worked on the database of the web application
 1.  Started working with the final draft.
