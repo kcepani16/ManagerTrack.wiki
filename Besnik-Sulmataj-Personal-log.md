@@ -33,7 +33,7 @@
 # **Week 3**
 * We chose Symfony as our main framework and we downloaded it and started getting familiarized with it.
 * Completely finished the first draft of sketches.
-* Finished the Requirements Specification Document, my job was from the executive summary until the non-functional requirements!
+*  I Finished the Requirements Specification Document, my job was from the executive summary until the non-functional requirements!
 * Discussed about next meetings.
 
 # **Week 2**
@@ -41,9 +41,9 @@
 
 * We decided together that the application will be a Web Application .
 
-* We discussed the functions for  our Web Application.
+* I discussed the functions for  our Web Application.
 
-* We made some  research on the topic that were chosen this week.
+* I made some  research on the topic that were chosen this week.
 
 * We also started working and making the schemas ready.
 
