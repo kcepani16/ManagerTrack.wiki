@@ -1,3 +1,9 @@
+# Week 10
+* This week I did my part on the final draft of requirements, required by the professor.
+* I Helped the group with the database.
+* I worked on the organizational requirements and also the external ones.
+* Discussed with the group about the code, as Alisa finished it. 
+
 # Week 9
 * Worked on the database of the software
 * Started working with the code for the software. 
