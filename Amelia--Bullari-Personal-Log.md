@@ -61,3 +61,15 @@
 
 2. I discussed with the group on balancing the work within the group. 
 
+# Week 9 
+1. Started working with the code of the software
+
+2. Discussed with the group how we going to separate work
+
+
+# Week 10
+1. During this week I did my part on the final draft of requirements.
+
+2. I worked on the Activity Diagrams and Collaboration Diagrams
+
+3. Discussed with the group about the code, as Alisa finished it.    
