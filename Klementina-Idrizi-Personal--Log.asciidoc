@@ -1,6 +1,11 @@
 # Week 10
 
+I worked on my part on the final draft of requirements that is required.
+I worked on some diagrams by fixing some small things that was required.
+Discussed with the group about the code, as Alisa finished it.
+
 # Week 9
+
 . Started working with the code for the software.
 . Started working on the database of the software
 
